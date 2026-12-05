@@ -380,7 +380,7 @@
         <!-- Use maven download plugin for downloading non-maven files (zip, jar, ...) -->
         <groupId>com.googlecode.maven-download-plugin</groupId>
         <artifactId>download-maven-plugin</artifactId>
-        <version>1.4.2</version>
+        <version>1.13.0</version>
         <executions>
           <!-- Download LDAP Browser -->
           <execution>
